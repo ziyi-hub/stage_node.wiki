@@ -5,8 +5,8 @@ http://localhost:3333/auth/signup
 
 body => json
 {
-    "pseudo": "ziyi",
-    "email": "ziyi@gmaill.com",
+    "pseudo": "kevin",
+    "email": "kevin@gmaill.com",
     "password": "erezrze",
     "event": 0,
     "claw": 0,
