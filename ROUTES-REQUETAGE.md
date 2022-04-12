@@ -5,13 +5,13 @@ http://localhost:3333/auth/signup
 
 body => json
 {
-    "pseudo": "kevin",
-    "email": "kevin@gmaill.com",
-    "password": "kevin",
-    "event": -1,
-    "claw": -1,
-    "king": -1,
-    "exchange": -1,
+    "pseudo": "ziyi",
+    "email": "ziyi@gmaill.com",
+    "password": "erezrze",
+    "event": 0,
+    "claw": 0,
+    "king": 0,
+    "exchange": 0,
     "rewardLevel": ""
 }
 
